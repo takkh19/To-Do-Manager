@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Todo App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Todo Manager</h1>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="დაამატე დავალება...">
+      <button id="addBtn">დამატება</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="stats">
+      <p>სულ: <span id="total">0</span></p>
+      <p>დასრულებული: <span id="completed">0</span></p>
+      <p>დარჩენილი: <span id="remaining">0</span></p>
+    </div>
+
+    <button id="clearAllBtn">გასუფთავება</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

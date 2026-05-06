@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* main */
+body {
+  background: linear-gradient(135deg, #ffe4ec, #e0c3fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 15px;
+  color: #ff6b9a;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 12px;
+  background: #ff6b9a;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #ff3f7f;
+}
+
+
+ul {
+  list-style: none;
+  margin: 15px 0;
+}
+
+li {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+
+.stats {
+  margin: 15px 0;
+  font-size: 14px;
+  & p {
+    margin: 5px 0;
+  }
+}
+
+
+#clearAllBtn {
+  width: 100%;
+  background: #9c6bff;
+}
+
+#clearAllBtn:hover {
+  background: #7a4dff;
+}
